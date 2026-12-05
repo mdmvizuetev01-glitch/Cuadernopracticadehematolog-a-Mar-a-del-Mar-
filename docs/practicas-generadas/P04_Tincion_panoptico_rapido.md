@@ -137,8 +137,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | No aplica |
-| Configuración de equipos (si procede) | [Identifica microscopio y objetivo empleados; anota solo la configuración realmente usada y el uso de aceite si procede] |
-| Características del producto o resultado final | [Describe zona de lectura, contraste, fondo, precipitados, artefactos y conservación celular; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
+| Configuración de equipos (si procede) | Microscopio óptico. Objetivos de 4x, 10x y 40x |
+| Características del producto o resultado final | Se valorará la distribución de las células sanguíneas, el contraste entre sus componentes, la presencia de precipitados y posibles artefactos, así como la conservación de las estructuras celulares.|
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
