@@ -232,19 +232,30 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+|No se detectaron incidencias|Se siguieron las indicaciones y medidas de seguridad establecidas. | Se mantuvieron las condiciones adecuadas de manipulación y centrifugación.| No, la práctica se desarrolló correctamente. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Explica qué capas observaste en la muestra real con EDTA y cómo la centrifugación las separó. Relaciona la transferencia con la preservación de la interfaz celular, y distingue plasma de componentes transfusionales preparados mediante procesos validados. Separa observación e inferencia; no atribuyas esterilidad, ausencia de plaquetas ni utilidad clínica a la muestra.
 
-[Escribe aquí tu interpretación técnica.]
+La centrifugación permitió separar los componentes de la sangre gracias a las diferencias de densidad entre ellos. Al utilizar EDTA, se evitó que la sangre coagulara, permitiendo mantener sus componentes separados mediante la centrifugación.
+
+Después del giro se distinguen tres capas. En la parte superior queda el plasma, que es la fracción líquida de la sangre. En el centro aparece la capa leucoplaquetaria, formada por leucocitos y plaquetas, y en el fondo se depositan los eritrocitos, debido a que son las células más densas.
+
+Durante el trasvase del plasma es importante no llegar hasta la capa leucoplaquetaria, ya que podríamos arrastrar células y alterar la muestra obtenida.
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si identificaste las fases y realizaste el trasvase previsto; respáldalo con registros y evidencias. Señala las desviaciones del PNT o del protocolo OMS aplicado, la calidad de la separación y por qué el resultado de aula no certifica un componente transfusional.
 
-[Escribe aquí tu conclusión.]
+Con esta práctica he aprendido a separar los componentes de la sangre mediante centrifugación y a reconocer las diferentes capas que se forman después del proceso.
+
+He podido comprender la importancia del anticoagulante EDTA para evitar la coagulación y permitir la separación del plasma, la capa leucoplaquetaria y los eritrocitos.
+
+También he aprendido que es fundamental equilibrar correctamente los tubos, comprobar la compatibilidad del material y respetar las medidas de bioseguridad durante toda la práctica.
+
+Como conclusión, la centrifugación es una técnica muy importante en el laboratorio clínico, ya que permite separar los componentes de una muestra y facilitar su posterior análisis.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -252,33 +263,45 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso del manejo de la muestra o de la centrifugación exigió más cuidado y cómo comprobaste que se hizo correctamente? ¿Qué medidas de bioseguridad específicas aplicaste durante el destaponado de los tubos y el trasvase de líquidos?
 
-   [Respuesta del alumnado]
+El paso que más cuidado necesitó fue el trasvase del plasma, porque había que evitar coger parte de la capa leucoplaquetaria o de los eritrocitos. Para hacerlo correctamente se utilizó una pipeta de transferencia y se procuró no alterar las capas.
+
+Durante la manipulación se utilizaron bata y guantes, evitando el contacto directo con la sangre y las posibles salpicaduras. También se mantuvieron los tubos correctamente colocados y se eliminaron los residuos en los contenedores correspondientes.
 
 **2. Interpretación:** ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?
 
-   [Respuesta del alumnado]
+Después de la centrifugación se pueden distinguir tres fases: el plasma en la parte superior, la capa leucoplaquetaria en el centro y los eritrocitos en el fondo.
+
+El plasma normal suele presentar un color amarillo claro y un aspecto transparente. Si presenta un tono rojizo puede indicar hemólisis; si tiene un color amarillo muy intenso puede relacionarse con ictericia, y si presenta un aspecto blanquecino o lechoso puede deberse a lipemia.
+
+Estas alteraciones deben valorarse visualmente y, si es necesario, confirmarse mediante las pruebas correspondientes. 
 
 **3. Conclusiones:** Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.
 
-   [Respuesta del alumnado]
+Es muy fina porque los leucocitos y las plaquetas representan una proporción pequeña del volumen total de sangre.
+
+Si esta capa fuera demasiado gruesa, podría indicar un aumento de leucocitos, como ocurre en algunas situaciones de leucocitosis.
+
+Si hubiéramos utilizado un tubo sin anticoagulante, la sangre habría coagulado y, después de centrifugarla, habríamos obtenido suero en lugar de plasma. La diferencia es que el plasma conserva los factores de coagulación, mientras que el suero se obtiene después de que la sangre haya coagulado y carece de fibrinógeno funcional.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica o preanalítica requiere separar plasma de células? Explica y justifica tu respuesta.
 
-   [Respuesta del alumnado]
+Una técnica que necesita separar el plasma de las células sanguíneas es la realización de determinadas pruebas bioquímicas. La centrifugación permite obtener una parte líquida de la sangre para analizar diferentes sustancias, evitando que las células interfieran en los resultados.
+
+Es importante utilizar el anticoagulante adecuado dependiendo de la prueba que se vaya a realizar, ya que no todos los análisis permiten utilizar el mismo tipo de plasma.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 06/10/26 |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja de trabajo con Sofía |
+| Modalidad y origen de evidencia |Real autorizada |
+| Materiales, equipo o fuente usados | Sangre total con EDTA, centrífuga Nahita, rotor, adaptador, pipeta y tubo secundario |
+| Controles | Autorización, integridad del tubo, equilibrado y medidas de bioseguridad |
+| Resultado |	Separación de los componentes sanguíneos mediante centrifugación  |
+| Interpretación | Identificación del plasma, capa leucoplaquetaria y eritrocitos |
+| Incidencias y acciones |	No se detectaron incidencias |
+| Ruta de residuos |Contenedores de residuos biosanitarios|
+| Estado de entrega | Entregada |
