@@ -124,13 +124,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Lanceta estéril, capilar,  |
+| Instrumental | 	Lanceta de seguridad estéril de un solo uso, capilar de microhematocrito heparinizado, soporte/dispensador compatible, portaobjetos y portaobjetos extensor.  |
 | Equipos | No aplica |
 | Reactivos/materiales | Portaobjetos, portaobjetos extensor, material de transferencia autorizado, guantes,bata, antiséptico  y material de limpieza] |
 
 | Residuo previsto | Tipo |
-|---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | Punzocortantes |
+|Gasas, guantes y otros materiales desechables contaminados con sangre|Biosanitarios|
+|  Lanceta usada y capilares contaminados| Punzocortantes |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,8 +140,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | No aplica |
 | Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
@@ -199,7 +199,7 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | [Completa] | No se detectaron incidencias |  No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -211,7 +211,7 @@ Compara tus extensiones y justifica cuál presenta mejor calidad técnica y qué
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -219,20 +219,19 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 
 **1. Procedimiento:** ¿Qué decisiones sobre la técnica realizada (localización de la gota, volumen de la gota, inclinación del portaobjetos extensor, apoyo y fuerza del portaobjetos extensor, velocidad del movimiento extensor) influyeron más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
+Las decisiones más importantes fueron colocar la gota cerca de un extremo del portaobjetos, utilizar una cantidad pequeña de sangre y mantener el extensor con una inclinación de entre 30 y 45°. También era importante esperar a que la sangre se distribuyera por todo el borde del extensor y deslizarlo hacia delante con un movimiento continuo, sin ejercer demasiada presión. La calidad se comprueba observando si la extensión queda uniforme, con grosor progresivamente menor y un borde de pluma definido.
 
 **2. Interpretación:** ¿Por qué es importante realizar una extensión correcta?
 
-   [Respuesta del alumnado]
+Es importante porque una extensión bien realizada permite que las células sanguíneas queden distribuidas en una capa fina y suficientemente uniforme. Así, cuando se realice la tinción y la observación microscópica, será más fácil distinguir las células y valorar su morfología. Si la preparación es demasiado gruesa o presenta estrías, agujeros o zonas irregulares, la observación puede resultar difícil y la muestra no ofrecerá una imagen representativa. Por eso, la técnica de preparación influye directamente en la calidad del examen posterior.
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-   [Respuesta del alumnado]
+La zona más importante es la monocapa, situada hacia la parte final de la extensión, antes del borde de pluma. En esa región las células deben quedar separadas y distribuidas sin demasiadas superposiciones, por lo que es la zona más adecuada para su observación microscópica. La parte inicial suele ser más gruesa y puede presentar células amontonadas, mientras que en el extremo más fino algunas pueden quedar demasiado distorsionadas o dispersas. Para localizarla en mi preparación tendría que comprobar visualmente el portaobjetos.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
-   [Respuesta del alumnado]
-
+Mejoraría el control del tamaño de la gota y practicaría el movimiento del extensor para mantener una velocidad constante durante todo el recorrido. Antes de extender, comprobaría que los dos portaobjetos están limpios y que el borde del extensor contacta de manera uniforme con la gota
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
@@ -240,10 +239,10 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 | Identificador de práctica | `P03` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Agrupamiento |  Grupo 4 |
+| Modalidad y origen de evidencia | Real autorizada — sangre capilar propia |
+| Materiales, equipo o fuente usados |Lanceta de seguridad de un solo uso, capilar de microhematocrito heparinizado, portaobjetos, extensor, guantes, bata, antiséptico y material de limpieza, según el inventario aportado. |
+| Controles | La ficha establece comprobar autorización, PNT, supervisión, material, trazabilidad, identificación del portaobjetos, ángulo de 30–45°, movimiento continuo, secado al aire y eliminación de residuos. No se han aportado evidencias de cada control; completar según lo realizado realmente. |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
