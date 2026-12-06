@@ -308,7 +308,13 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **4. Aprendizaje y transferencia. Bioseguridad y gestión de residuos químicos:** ¿Qué hábito o medida de seguridad de la manipulación de metanol y colorantes es más eficaz para reducir riesgos ambientales y laborales?
 
-   [Respuesta del alumnado]
+Una medida fundamental es utilizar siempre los equipos de protección individual y manipular los colorantes siguiendo sus fichas de datos de seguridad.
+
+El metanol es una sustancia tóxica e inflamable, por lo que debe evitarse la inhalación de vapores y el contacto directo con la piel y los ojos. Su manipulación debe realizarse siguiendo las condiciones de ventilación y protección establecidas por el centro.
+
+Los residuos de colorantes deben depositarse en los recipientes específicos para residuos químicos, mientras que el material contaminado con sangre debe segregarse como residuo biológico y los objetos punzantes en contenedores rígidos.
+
+La correcta separación de residuos evita accidentes y reduce el impacto ambiental.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
