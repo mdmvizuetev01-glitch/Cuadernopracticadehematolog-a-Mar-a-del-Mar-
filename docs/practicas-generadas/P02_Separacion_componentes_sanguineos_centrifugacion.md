@@ -129,13 +129,12 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 | Compatibilidad tubo–rotor–centrífuga | Nahita/E0010260486343, 2645, rotor y adaptador] |
 | RCF, tiempo, temperatura y freno aplicados |2000-3000 x g, 15 min, 15-24; fuente protocolo de la practica |
 | Protección, contención y gestión de residuos |Mantener el tubo cerrado excepto cuando se vaya a trabajar con el, utilizar todos los EPIS necesarios como es la bata, guantes , guardar los tubos en el frigorífico  |
-| Condición de los datos real | [Completa] |
+| Condición de los datos real | Real autorizada |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
-
-Espero observar la separación de los componentes de la sangre en tres partes. La primera es la capa del plasma la segunda la leucocitaria y la tercera la eritrocitaria.
+Antes de centrifugar, esperaba que la muestra de sangre total anticoagulada con EDTA se separase en distintas fases por efecto de la fuerza centrífuga. La fase superior correspondería al plasma; en la zona intermedia podría observarse una capa leucoplaquetaria, formada principalmente por leucocitos y plaquetas; y en el fondo quedarían los eritrocitos, que son las células más densas. También esperaba que la separación permitiera transferir el plasma a un tubo secundario sin arrastrar la interfaz celular.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -143,7 +142,7 @@ Espero observar la separación de los componentes de la sangre en tres partes. L
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Autorización, código anónimo y procedencia docente | Autorización total E001026048643Banco de Sangre de Extremadura | Si | Se mantuvo la confidencialidad y la muestra procedia del banco de sangre  |
+| Autorización, código anónimo y procedencia docente | Autorización total E001026048643 Banco de Sangre de Extremadura | Si | Se mantuvo la confidencialidad y la muestra procedia del banco de sangre  |
 | Integridad del tubo y compatibilidad con rotor/adaptador | Tubo en buen estado y bien colocado en el rotor  | Si| No se observaron daños y el tubo era compatible con el equipo |
 | Parámetros transcritos del PNT o protocolo OMS y equilibrado|  Parámetros de centrifugación anotados y tubos equilibrados antes de centrifugar | Si |Se siguio el procedimiento establecido y se realizo un equilibrado adecuado |
 | Transferencia, residuos y descontaminación según procedimiento y evaluación | Manipulación de la muestra y eliminación de residuos según el procedimiento  |Si | Se siguieron las normas de seguridad y descontaminación establecidas |
@@ -152,17 +151,20 @@ Espero observar la separación de los componentes de la sangre en tres partes. L
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | [Completa] | [Sin datos del donante] | [Real autorizada] | [Completa] |
-| Tubo, centrífuga, rotor y adaptador | [Completa] | [Marca/modelo] | [Real / alternativa] | [Completa] |
-| RCF, tiempo, temperatura y freno | [Completa] | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
-| Aspecto antes y después del giro | [Completa] | [Descripción visual] | [Real / imagen / simulación] | [Completa] |
-| Fases reconocidas y transferencia de plasma | [Completa] | [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
+| Código anónimo de muestra |E001026048443  | Sin datos del donante | Real autorizada | Completa |
+| Tubo, centrífuga, rotor y adaptador | Tubo de EDTA de 9ml| Nahita/Model 2645| Real | Se comprobo la colocación del tubo |
+| RCF, tiempo, temperatura y freno | 2000-3000 x g, minimo 15 min y 15-24º| [× g / min / °C / ajuste] | Protocolo OMS | Parámetros de referencia  |
+| Aspecto antes y después del giro |Tras la centrifugación, se observa el plasma en la parte superior del tubo, una fina capa de leucocitos y plaquetas en el centro y los glóbulos rojos en la parte inferior. | Aspecto y disposición de las capas	 | Real| La separación permite distinguir los componentes sanguíneos por sus diferencias de densidad tras la centrifugación.|
+| Fases reconocidas y transferencia de plasma | Plasma en la parte superior, capa leucoplaquetaria en la zona intermedia y eritrocitos en el fondo.|el plasma queda arriba, la capa de leucocitos y plaquetas en el centro y los glóbulos rojos abajo. | Real|Se identificaron las diferentes fases y se realizó el trasvase del plasma evitando mezclarlo con los componentes celulares.  |
 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental. Incluye un esquema rotulado de las fases observadas e indica si la capa leucoplaquetaria se distinguió claramente.
+Tras realizar la centrifugación de la muestra de sangre total con EDTA, se consiguió separar sus componentes en diferentes fases según su densidad.
 
-[Escribe aquí el resultado principal.]
+En la parte superior se encuentra el plasma, que presenta un aspecto líquido y un color amarillento. En la zona intermedia se sitúa la capa leucoplaquetaria, formada por leucocitos y plaquetas, que suele ser bastante fina. Finalmente, en la parte inferior quedan los eritrocitos, que forman una capa de color rojo oscuro.
+
+El resultado permite diferenciar los principales componentes sanguíneos y comprender cómo actúa la centrifugación para separarlos. Posteriormente, se puede transferir el plasma a otro tubo procurando no arrastrar la capa leucoplaquetaria.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
