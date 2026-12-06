@@ -160,6 +160,7 @@ Antes de centrifugar, esperaba que la muestra de sangre total anticoagulada con 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental. Incluye un esquema rotulado de las fases observadas e indica si la capa leucoplaquetaria se distinguió claramente.
+
 Tras realizar la centrifugación de la muestra de sangre total con EDTA, se consiguió separar sus componentes en diferentes fases según su densidad.
 
 En la parte superior se encuentra el plasma, que presenta un aspecto líquido y un color amarillento. En la zona intermedia se sitúa la capa leucoplaquetaria, formada por leucocitos y plaquetas, que suele ser bastante fina. Finalmente, en la parte inferior quedan los eritrocitos, que forman una capa de color rojo oscuro.
