@@ -235,19 +235,18 @@ Responde individualmente a partir del caso que elegiste.
 
 **1. Cálculo:** ¿Qué comprobación te ayudó a detectar un posible error de unidades o de sustitución?
 
-   [Respuesta del alumnado]
+La comprobación que más me ayudó fue verificar que el RBC multiplicado por el VCM coincidiera aproximadamente con el hematocrito. También revisé que cada índice tuviera las unidades correctas, por ejemplo, fL para el VCM, pg para la HCM y g/L para la CHCM. Así pude detectar y corregir posibles errores en los cálculos.
 
 **2. Pruebas complementarias:** ¿Qué dato o prueba diagnóstica adicional tendría más valor para distinguir las causas que propusiste y por qué?
 
-   [Respuesta del alumnado]
+Una prueba importante sería medir la eritropoyetina (EPO) en sangre, ya que ayuda a diferenciar entre una posible policitemia vera y una eritrocitosis secundaria. También sería útil estudiar la mutación JAK2 y medir la saturación de oxígeno para investigar posibles causas relacionadas con la falta de oxígeno.
 
 **3. Extensión de sangre periférica:** ¿En tu caso concreto, sería de utilidad realizar una extensión, tinción y observación al microscopio? ¿Por qué?
 
-   [Respuesta del alumnado]
-
+Sí, sería útil porque permitiría observar directamente la forma, el tamaño y las características de los eritrocitos. También ayudaría a detectar alteraciones morfológicas que no se pueden identificar únicamente mediante los índices eritrocitarios. Sin embargo, no sería suficiente por sí sola para determinar la causa de la eritrocitosis.
 **4. Parámetros:** ¿Qué dos parámetros de los anteriores consideras más importantes en el estudio de las anemias? ¿Por qué?
 
-   [Respuesta del alumnado]
+Considero que los dos parámetros más importantes son la hemoglobina y el VCM. La hemoglobina permite valorar si existe una disminución de la concentración de hemoglobina compatible con anemia, mientras que el VCM ayuda a clasificarla en microcítica, normocítica o macrocítica. Juntos proporcionan información importante para orientar el estudio de una posible anemia.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
