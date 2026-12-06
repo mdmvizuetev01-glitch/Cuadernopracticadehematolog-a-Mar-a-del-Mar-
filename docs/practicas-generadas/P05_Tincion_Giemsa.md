@@ -114,14 +114,16 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 | Autorización o modalidad asignada | Autorización|
 | PNT, fuente o material docente consultado |OMS, procedimiento normalizado de Giemsa para frotis de malaria (SOP 07a)  |
 | Equipo/material realmente utilizado | Microscoscopio óptico, cristalizador, puente de tinción  |
-| Medidas de seguridad aplicadas | [Completa o «No aplica»] |
+| Medidas de seguridad aplicadas | Uso de bata y guantes, mantenimiento del puesto de trabajo limpio y ordenado |
 | Condición de los datos (real/simulada/documental) | Real |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Se espera obtener una preparación correctamente teñida mediante la técnica de Giemsa, que permita diferenciar las estructuras celulares por sus características de coloración y contraste.
+
+Se prevé observar diferencias entre los componentes celulares, especialmente en la intensidad de la coloración nuclear y citoplasmática. La calidad del resultado dependerá de factores como la preparación de la muestra, la fijación y las condiciones de tinción establecidas en el procedimiento autorizado
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -138,15 +140,17 @@ Indica qué esperas observar o resolver. Si trabajas con datos simulados o docum
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| [Registro 1] | [Completa] | [Completa] | [Completa] | [Completa] |
-| [Registro 2] | [Completa] | [Completa] | [Completa] | [Completa] |
-| [Registro 3] | [Completa] | [Completa] | [Completa] | [Completa] |
+| Técnica empleada | Tinción de Giemsa | Procedimiento de tinción| Real | Permite mejorar el contraste de las estructuras celulares |
+|Equipo de investigación | Microscopio óptico| Observación microscópica |Real |Utilizado para examinar la preparación|
+|Calidad de la tinción| [Completa] |Coloración y contraste | Real | Se debe valorar la uniformidad y diferenciación de estructuras |
 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
 
-[Escribe aquí el resultado principal.]
+Se realizó una actividad práctica relacionada con la tinción de Giemsa, utilizando el material de laboratorio indicado y el microscopio óptico para la observación de la preparación.
+
+La técnica permite aumentar el contraste entre los componentes celulares y facilitar su identificación morfológica. La valoración definitiva de la calidad de la tinción debe basarse en la observación directa de la preparación, teniendo en cuenta la intensidad de la coloración, el contraste y la presencia de posibles artefactos.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -213,19 +217,31 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Posible presencia de precipitados o artefactos | Déposito de colorante o contacminación de la preparación | Comprobar la limpieza del material y valorar la preparación microscópicamente |Sí, ya que a la hora de visualizar bajo el microscopio se veían y dificultaban el resultado  |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Relacionar la selección de tinción con la observación morfológica básica y registrar limitaciones de la preparación. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Giemsa es una técnica de tipo Romanowsky utilizada para facilitar la observación de las características morfológicas de las células sanguíneas.
+
+Su fundamento se basa en la interacción de los componentes del colorante con diferentes estructuras celulares, permitiendo obtener contrastes de coloración entre el núcleo y el citoplasma.
+
+Durante la práctica se trabajó con material de laboratorio y un microscopio óptico para examinar la preparación. La calidad de la tinción debe valorarse atendiendo a la diferenciación de las estructuras, la intensidad del color, la uniformidad de la preparación y la posible aparición de artefactos.
+
+Es importante tener en cuenta que una tinción deficiente puede dificultar la interpretación morfológica. Entre sus posibles causas se encuentran una fijación inadecuada, variaciones en las condiciones de tinción o problemas relacionados con el estado del reactivo.
+
+La observación obtenida tiene una finalidad didáctica y no permite establecer diagnósticos clínicos individuales.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+La práctica permitió trabajar con la técnica de tinción de Giemsa y conocer su utilidad en el estudio morfológico de las células sanguíneas.
+
+Se identificó la importancia del material de laboratorio, del cumplimiento del procedimiento establecido y de la utilización del microscopio óptico para valorar la preparación.
+
+Como conclusión, esta técnica constituye una herramienta importante en hematología porque facilita la diferenciación de las estructuras celulares. No obstante, la calidad de la preparación debe comprobarse mediante criterios de control y observación microscópica antes de considerar válida su interpretación.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -233,19 +249,18 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión del flujo influyó más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
-
+La decisión más importante fue seguir el procedimiento establecido para la tinción y comprobar previamente que el material estuviera preparado correctamente. Esto es fundamental porque cualquier error durante el proceso puede afectar a la coloración final y dificultar la observación microscópica.
 **2. Interpretación:** ¿Qué hallazgo o cálculo requiere mayor cautela y qué otra explicación considerarías?
 
-   [Respuesta del alumnado]
+La valoración de la intensidad y uniformidad de la tinción requiere especial cuidado. Una coloración demasiado intensa o demasiado débil puede deberse a diferentes factores técnicos, por lo que no debe atribuirse directamente a una alteración celular.
 
 **3. Conclusiones:** ¿Qué evidencia respalda mejor tu conclusión y cuál es su principal limitación?
 
-   [Respuesta del alumnado]
+La evidencia más importante es la preparación observada mediante el microscopio óptico. Su principal limitación es que la calidad de la tinción condiciona la identificación de las estructuras y que una observación aislada no permite establecer conclusiones diagnósticas.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías y cómo aplicarías este aprendizaje a otra técnica hematológica?
 
-   [Respuesta del alumnado]
+Mejoraría el registro de las condiciones del procedimiento y la documentación fotográfica de las diferentes fases. Estos conocimientos pueden aplicarse a otras técnicas hematológicas, como la tinción de Wright, ya que también requieren controlar la coloración y valorar correctamente la morfología celular.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
