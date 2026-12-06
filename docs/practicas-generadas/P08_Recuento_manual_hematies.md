@@ -263,17 +263,17 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 26/11/26 |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento |Individual |
+| Modalidad y origen de evidencia |Documental con datos ficticios facilitados. Sin muestra biológica ni medición propia.|
+| Materiales, equipo o fuente usados |Tabla del caso D, calculadora básica y material de escritura.|
+| Controles | - |
+| Resultado | 	VCM: 88,9 fL; HCM: 29,4 pg; CHCM: 330,4 g/L; RDW-CV: 13,7 %. |
+| Interpretación |Patrón normocítico, sin hipocromía y con RDW-CV normal. Valores de RBC, Hb y Hct elevados, compatibles con una posible eritrocitosis.  |
+| Incidencias y acciones | No aplica |
+| Ruta de residuos | No aplica |
+| Estado de entrega | Entregado |
 
 
 
