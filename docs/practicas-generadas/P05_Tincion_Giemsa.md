@@ -98,7 +98,7 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** María del Mar Vizuete 
-- **Fecha real de realización:** [dd/mm/aaaa]
+- **Fecha real de realización:** 27-10-26
 - **Grupo:** 2º LCB
 - **Pareja de trabajo, si procede:** Grupo 4
 - **Rol o tarea principal:** Técnico de laboratorio 
