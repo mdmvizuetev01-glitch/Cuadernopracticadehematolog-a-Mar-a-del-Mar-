@@ -109,7 +109,7 @@ Consulta de las referencias enlazadas: **12/10/2026**. No se ha identificado un 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** María del Mar Vizuete
-- **Fecha real de realización:** [dd/mm/aaaa]
+- **Fecha real de realización:** 15-10-26
 - **Grupo:** 2º LCB 
 - **Pareja de trabajo, si procede:** Grupo 4
 - **Rol o tarea principal:** Técnico de laboratorio 
