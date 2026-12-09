@@ -97,10 +97,10 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** María del Mar Vizuete
-- **Fecha real de realización:** [dd/mm/aaaa]
+- **Fecha real de realización:** 10-11-26
 - **Grupo:**2ºLCB
 - **Pareja de trabajo, si procede:** Grupo 4
-- **Rol o tarea principal:** Técnico de labooratorio
+- **Rol o tarea principal:** Técnico de laboratorio
 - **Modalidad realmente realizada:** Real autorizada
 - **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
 
