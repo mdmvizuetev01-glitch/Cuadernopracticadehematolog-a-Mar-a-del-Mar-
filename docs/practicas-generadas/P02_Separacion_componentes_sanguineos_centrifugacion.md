@@ -178,7 +178,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Muestra docente codificada y material preparado antes de la centrifugación; no deben aparecer etiquetas, nombres ni números de donación.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/P02_01_muestra_puesto.jpg)
+![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/WhatsApp Image 2026-12-09 at 09.06.46 (3).jpg)
 
 *Figura 1. Preparación de la muestra docente y el puesto, con cualquier dato del donante fuera de encuadre.*
 
