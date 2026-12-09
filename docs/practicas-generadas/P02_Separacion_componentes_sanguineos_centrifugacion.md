@@ -200,7 +200,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Carga equilibrada según el manual del equipo; registra si la RCF y el tiempo proceden del PNT local o del protocolo OMS, sin fotografiar identificadores.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.]
+![Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.](../assets/P02/P02_03_carga_centrifuga.jpg) 
 
 *Figura 3. Disposición equilibrada inmediatamente antes del ciclo establecido por el PNT local o, si no existe, por el protocolo OMS.*
 
