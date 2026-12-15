@@ -140,7 +140,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) |  |
+| Configuración de equipos (si procede) | Se contempla el uso de una cámara Improved Neubauer con una profundidad de 0,1 mm y un microscopio óptico. No se utilizaron equipos reales en esta actividad documental. |
 | Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
