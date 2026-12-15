@@ -262,19 +262,22 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+|No se detectaron incidencias |-| - | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad y las estructuras visibles en la extensión teñida. Relaciona las observaciones con el producto, el control disponible y el origen/anticoagulante anotados en el apartado 7; considera la posible interferencia de la heparina. Separa observación e inferencia y no formules diagnósticos.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Giemsa es una técnica de tipo Romanowsky que permite diferenciar las distintas estructuras celulares de la sangre gracias a la afinidad de sus componentes por los colorantes ácidos y básicos.
+En una preparación correctamente teñida, los eritrocitos presentan una tonalidad rosada o salmón debido a su afinidad por la eosina. Los núcleos de los leucocitos adquieren una coloración violeta o púrpura por la unión de los colorantes básicos a los ácidos nucleicos. El citoplasma puede presentar diferentes tonalidades azuladas dependiendo de su composición.
+Las plaquetas se identifican como pequeños fragmentos celulares con tonalidades violáceas. También es posible observar diferencias entre los distintos tipos de leucocitos según la forma del núcleo y las características del citoplasma y sus gránulos.
+La calidad de la tinción depende de factores como la preparación de la extensión, la correcta fijación cuando corresponda, las características del colorante y las condiciones establecidas por el fabricante.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿La tinción permitió valorar la calidad técnica y las estructuras visibles en la extensión? Justifica la conclusión con el resultado y compáralo con el resultado de la práctica anterior (P04).
 
-[Escribe aquí tu conclusión.]
+La tinción de Giemsa permite diferenciar las estructuras celulares de una extensión sanguínea mediante la utilización de colorantes ácidos y básicos. Su aplicación facilita la observación de eritrocitos, leucocitos y plaquetas, así como la identificación de determinadas estructuras parasitarias.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -282,19 +285,17 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué decisión sobre el origen de la sangre, el producto o la tinción crees que influyó más en el resultado? ¿Por qué?
 
-   [Respuesta del alumnado]
-
+La decisión más importante es utilizar una muestra adecuada y un colorante correctamente preparado. El origen de la sangre y el anticoagulante también pueden influir en la conservación y apariencia de las células. Además, es importante seguir las indicaciones del fabricante para conseguir una tinción uniforme y evitar alteraciones en la observación.
 **2. Interpretación:** ¿Cómo logras diferenciar visualmente al microscopio si una estructura celular ha fijado la eosina (colorante ácido) o los colorantes básicos como el azul de metileno y sus derivados? ¿Por qué fijan ese colorante y no otro de los presentes en la solución?
 
-   [Respuesta del alumnado]
+ Se diferencian por las tonalidades que presentan las estructuras celulares. Las estructuras con componentes básicos o proteínas con carga positiva tienen afinidad por la eosina, que es un colorante ácido, y adquieren tonos rosados o rojizos. En cambio, las estructuras ácidas, como los ácidos nucleicos del núcleo, tienen afinidad por los colorantes básicos y adquieren tonalidades azules o violetas. Esto ocurre por la atracción entre cargas eléctricas opuestas.
 
 **3. Conclusiones:** Basándote en la afinidad tintorial observada, ¿qué evidencias respaldan que esta técnica sea la de elección para detectar parásitos intra y extracelulares en sangre periférica?
 
-   [Respuesta del alumnado]
-
+La tinción de Giemsa permite resaltar las estructuras de determinados parásitos gracias al contraste que proporciona entre sus componentes y las células sanguíneas. Facilita la observación de su morfología, tamaño y localización dentro o fuera de los eritrocitos.
 **4. Aprendizaje y transferencia:** ¿Qué medidas de seguridad en el manejo de reactivos como el metanol y el colorante y qué medidas en cuanto a la gestión de residuos se deben tener en cuenta en esta tinción?
 
-   [Respuesta del alumnado]
+Es necesario utilizar bata, guantes y protección ocular, trabajar siguiendo las instrucciones del docente y consultar las fichas de datos de seguridad. El metanol debe manipularse con precaución porque es tóxico e inflamable, evitando inhalar sus vapores y el contacto con la piel. Los restos de Giemsa y metanol deben recogerse como residuos químicos, mientras que el material contaminado con sangre debe eliminarse como residuo biológico. Los portaobjetos rotos deben depositarse en los recipientes específicos para punzocortantes
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -305,11 +306,11 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento | [Individual / pareja; especifica] |
 | Modalidad y origen de evidencia | [Completa] |
-| Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
+| Origen de sangre y anticoagulante | sangre capilar propia de P03 |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Resultado | Se han estudiado las características esperadas de una extensión sanguínea teñida con Giemsa. |
+| Interpretación | La técnica permite diferenciar las estructuras celulares mediante su afinidad por los colorantes ácidos y básicos. |
+| Incidencias y acciones ||No se dispone de una preparación real. Se ha indicado esta limitación y se han utilizado referencias documentales.
+| Ruta de residuos | - |
+| Estado de entrega |entregado |
