@@ -125,12 +125,12 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 | Elemento | Listado del alumnado |
 |---|---|
 | Instrumental | Cámara de Neubauer, cubreobjetos, micropipeta de volumen adecuado y puntas |
-| Equipos | Microscopio óptico |
+| Equipos | Calculadora|
 | Reactivos/materiales |Bata y EPI, lanceta estéril,antiséptico,gasas y contenedor de punzocortantes,líquido de Hayem|
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | Punzocortantes |
+| No aplica |Punzocortantes |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -141,7 +141,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
+| Configuración de equipos (si procede) |  |
 | Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
@@ -266,11 +266,11 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Fecha | 26/11/26 |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
 | Agrupamiento |Individual |
-| Modalidad y origen de evidencia |Documental con datos ficticios facilitados. Sin muestra biológica ni medición propia.|
-| Materiales, equipo o fuente usados |Tabla del caso D, calculadora básica y material de escritura.|
+| Modalidad y origen de evidencia ||
+| Materiales, equipo o fuente usados ||
 | Controles | - |
-| Resultado | 	VCM: 88,9 fL; HCM: 29,4 pg; CHCM: 330,4 g/L; RDW-CV: 13,7 %. |
-| Interpretación |Patrón normocítico, sin hipocromía y con RDW-CV normal. Valores de RBC, Hb y Hct elevados, compatibles con una posible eritrocitosis.  |
+| Resultado | 	 |
+| Interpretación |  |
 | Incidencias y acciones | No aplica |
 | Ruta de residuos | No aplica |
 | Estado de entrega | Entregado |
