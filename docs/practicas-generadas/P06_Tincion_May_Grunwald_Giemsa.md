@@ -118,8 +118,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+| Lancetas| Punzocortantes  |
+|Portaobjetos y capilares |Biológicos|
+|Restos de May-Grünwald, Giemsa y soluciones de lavado contaminadas con colorante|Residuo químico|
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -128,9 +129,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) | 	No se requieren cálculos numéricos para esta práctica. Se realizó una valoración cualitativa de la extensión y de la calidad de la tinción. |
+| Configuración de equipos (si procede) | Microscopio óptico. Se seleccionó una zona representativa de la extensión y se realizó la observación |
+| Características del producto o resultado final | Se obtuvo una preparación sanguínea teñida mediante la técnica combinada May-Grünwald-Giemsa, de color rosaceo- violeta |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -272,7 +273,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias| -| - | - |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -280,40 +281,39 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
-
-[Continúa la tabla si es necesario.]
+| Eritrocitos| Rosado |  La eosina se une a la hemoglobina y a proteínas citoplasmáticas.|
+|leucocito | 	Azul oscuro o violeta|	Los colorantes básicos se unen a los ácidos nucleicos, especialmente al ADN de la cromatina. | 
+| linfocito |Azul claro |	Presenta componentes basófilos que muestran afinidad por los colorantes básicos. | 
+| monocito |Gris azulado |La mezcla de componentes citoplasmáticos y la acción combinada de los colorantes producen una tonalidad azul grisácea.| 
+|neutrófilo|Lila|	La combinación de eosina y azures produce una coloración fina y poco intensa.|
+|Plaquetas| Violeta claro|Los gránulos contienen componentes que captan los colorantes básicos.|
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Concluye qué ventajas e inconvenientes observas en la tinción de May-Grünwald-Giemsa con respecto a la tinción de Giemsa. Basa la comparación en la preparación realizada, el contraste y la diferenciación de los elementos formes, la secuencia de trabajo y cualquier limitación o incidencia observada. Distingue tus observaciones de la información teórica.
 
-[Escribe aquí tu conclusión comparativa.]
-
+La tinción de May-Grünwald-Giemsa combina una fase de fijación y coloración con May-Grünwald y una coloración posterior con Giemsa. Esta combinación produce el efecto Romanowsky y permite diferenciar con mayor detalle los núcleos, el citoplasma y los gránulos de los leucocitos, además de observar los eritrocitos y las plaquetas. Frente a una tinción realizada únicamente con Giemsa, la técnica combinada aporta una secuencia de fijación y coloración que puede mejorar la diferenciación morfológica cuando se respetan el pH, los tiempos y el lavado.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde individualmente y relaciona cada respuesta con observaciones, resultados o decisiones de esta práctica.
 
 **1. Procedimiento. Control del tiempo de fijación y tinción:** ¿Cómo afectó el tiempo exacto de exposición al colorante May-Grünwald (fijación con metanol) a la adherencia de la muestra o al contraste final?
 
-   [Respuesta del alumnado]
+El tiempo de exposición a May-Grünwald es importante porque el metanol contribuye a fijar la extensión al portaobjetos. Si el tiempo o la aplicación no son adecuados, la fijación y la coloración pueden verse alteradas y afectar a la conservación de la morfología celular. Por eso se debe respetar el tiempo indicado por el procedimiento del centro y evitar diferencias entre preparaciones. En esta práctica, la valoración concreta debe basarse en el aspecto final observado.
 
 **2. Interpretación. Identificación de agregados plaquetarios vs. inclusiones:** Si detectas acumulaciones violáceas de pequeño tamaño, ¿qué características morfológicas o metodológicas te permiten diferenciar si se trata de agrupaciones plaquetarias reales o de un precipitado de azures de metileno?
 
-   [Respuesta del alumnado]
+Las agrupaciones plaquetarias están formadas por pequeños elementos de tamaño y aspecto relativamente uniformes, que pueden aparecer juntos en zonas de la extensión. Los precipitados de azures suelen tener aspecto irregular, distribución poco organizada y pueden aparecer también sobre el fondo o sobre distintas células. Para diferenciarlos hay que valorar su morfología, distribución y presencia en varias zonas de la preparación, evitando identificar como plaquetas cualquier depósito violáceo.
 
 **3. Conclusiones. Nitidez de estructuras citoplasmáticas y nucleares:** ¿En qué elementos formes específicos o estructuras celulares se aprecia con mayor claridad la ventaja del efecto Romanowsky de la tinción combinada?
 
-   [Respuesta del alumnado]
+La ventaja del efecto Romanowsky se aprecia especialmente en la cromatina de los núcleos y en los gránulos específicos de los granulocitos. La combinación de eosina y azures permite distinguir los tonos del núcleo, el citoplasma y los gránulos, facilitando la identificación morfológica de neutrófilos, eosinófilos y basófilos. También ayuda a diferenciar los tonos del citoplasma de linfocitos y monocitos.
 
 **4. Aprendizaje y transferencia. Bioseguridad y gestión de residuos químicos:** ¿Qué hábito o medida de seguridad de la manipulación de metanol y colorantes es más eficaz para reducir riesgos ambientales y laborales?
 
 Una medida fundamental es utilizar siempre los equipos de protección individual y manipular los colorantes siguiendo sus fichas de datos de seguridad.
-
 El metanol es una sustancia tóxica e inflamable, por lo que debe evitarse la inhalación de vapores y el contacto directo con la piel y los ojos. Su manipulación debe realizarse siguiendo las condiciones de ventilación y protección establecidas por el centro.
-
 Los residuos de colorantes deben depositarse en los recipientes específicos para residuos químicos, mientras que el material contaminado con sangre debe segregarse como residuo biológico y los objetos punzantes en contenedores rígidos.
-
 La correcta separación de residuos evita accidentes y reduce el impacto ambiental.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
@@ -323,14 +323,14 @@ La correcta separación de residuos evita accidentes y reduce el impacto ambient
 | Identificador de práctica | `P06` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja |
+| Modalidad y origen de evidencia |Portaobjetos, portaobjetos biselado, pipetas Pasteur, capilares, cristalizador, puente de tinción, microscopio óptico, muestra sanguínea autorizada, May-Grünwald, Giemsa, agua destilada o tampón y EPI. |
+| Materiales, equipo o fuente usados | Microscopio óptico |
+| Controles |-|
+| Resultado | 	Preparación sanguínea sometida a tinción May-Grünwald-Giemsa. La calidad final y las células identificadas deben describirse con las observaciones reales del microscopio y las fotografías de la sesión. |
+| Interpretación |La técnica combina colorantes ácidos y básicos y produce el efecto Romanowsky, que permite diferenciar componentes celulares por su afinidad tintorial. Véase el apartado 12. |
+| Incidencias y acciones | -|
+| Ruta de residuos |	Punzocortantes en contenedor rígido; material con sangre como residuo biológico; colorantes y soluciones contaminadas como residuo químico, según las FDS y las normas del centro. |
+| Estado de entrega | entregado |
 
  
