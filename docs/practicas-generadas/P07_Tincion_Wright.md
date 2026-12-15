@@ -107,7 +107,7 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 - **Pareja de trabajo, si procede:** Grupo 4
 - **Rol o tarea principal:** Tecnico de laboratorio
 - **Modalidad realmente realizada:** Tincion real supervisada
-- **Origen de la muestra:** [Muestra residual cedida para docencia por el Banco de Sangre de Extremadura / sangre capilar propia / frotis docente]
+- **Origen de la muestra:** sangre capilar propia
 - **Código no identificativo y anticoagulante:** [Completa lo que conste, sin copiar datos personales o clínicos]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -138,9 +138,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Microscopio/objetivos empleados; temporización y pH/dilución conforme al inserto, etiqueta o instrucciones del fabricante] |
-| Características del producto o resultado final | [Aspecto del frotis teñido: contraste, fondo, precipitados y conservación celular; origen de muestra, modalidad y limitaciones] |
+| Cálculos (si procede) | - |
+| Configuración de equipos (si procede) | [Microscopio/objetivos empleados 4x,10x,40x |
+| Características del producto o resultado final |- |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -293,53 +293,50 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+|No se detectaron incidencias |- | -| - |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la utilidad y los límites de una tinción hematológica y comparar preparaciones con trazabilidad de reactivo y origen. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
-
+La tinción de Wright es una técnica diferencial del tipo Romanowsky que permite distinguir los elementos formes de la sangre por sus características de coloración y morfología. Para valorar técnicamente el resultado hay que comprobar que el frotis esté bien extendido y seco, que exista un contraste adecuado entre las células y el fondo, que no haya precipitados que dificulten la observación y que las estructuras celulares se conserven.
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+El objetivo de la práctica es reconocer la utilidad y los límites de la tinción de Wright y aprender a valorar la calidad técnica de un frotis sanguíneo. La ficha recoge los materiales previstos, las medidas de bioseguridad y los controles que deben aplicarse. Sin embargo, al no disponer de fotografías ni de observaciones registradas de la preparación final, no se puede confirmar que se obtuviera una tinción valorable. La principal limitación es la falta de evidencias directas del resultado y de datos del producto y de las condiciones reales utilizadas. Para cerrar la valoración, sería necesario añadir las observaciones realizadas al microscopio y comprobar los parámetros con las instrucciones del fabricante.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde individualmente y relaciona cada respuesta con observaciones, resultados o decisiones de esta práctica.
 
 **1. Procedimiento. Tiempos y dilución:** ¿Qué efecto podría tener sobre la tinción apartarse de los tiempos o de la proporción colorante:tampón indicados por el fabricante? Justifica tu respuesta con el resultado observado.
-
-   [Respuesta del alumnado]
+Si no se respetan los tiempos o la proporción de colorante y tampón indicados por el fabricante, la tinción puede quedar demasiado intensa o demasiado débil. Esto puede dificultar la diferenciación de las células y provocar una pérdida de contraste. Por eso es importante respetar las indicaciones del producto para conseguir una tinción adecuada.
 
 **2. Interpretación. Precipitado o estructura celular:** Si observas partículas o un fondo teñido, ¿qué criterios de la preparación, el lavado y el colorante revisarías antes de interpretarlos como estructuras celulares?
 
-   [Respuesta del alumnado]
-
+Antes de interpretar las partículas como estructuras celulares, comprobaría que el portaobjetos esté limpio, que el colorante no tenga precipitados y que el lavado se haya realizado correctamente. También observaría la forma, el tamaño y la distribución de las partículas para diferenciarlas de las células sanguíneas. Si existen dudas, las registraría como posibles artefactos.
 **3. Conclusiones. Comparación de tinciones:** ¿Qué diferencia observable encuentras entre Wright y otra tinción hematológica trabajada? ¿Qué limitaciones impiden atribuirla únicamente al colorante?
 
-   [Respuesta del alumnado]
+La tinción de Wright y la de Giemsa pertenecen al grupo de tinciones Romanowsky y permiten diferenciar los elementos de la sangre. Pueden presentar diferencias en la intensidad y tonalidad de los colores. Sin embargo, estas diferencias también pueden depender del pH, los tiempos, la dilución y el estado de la muestra, por lo que no se pueden atribuir únicamente al colorante.
 
 **4. Aprendizaje y transferencia. Bioseguridad y residuos:** ¿Qué medida aplicarías para reducir la exposición a sangre, lancetas y colorantes, y cómo separarías los residuos generados?
 
-   [Respuesta del alumnado]
+Para reducir la exposición utilizaría bata, guantes y protección ocular cuando sea necesario. Manipularía las muestras de sangre con precaución y evitaría el contacto directo con los reactivos. Los materiales contaminados con sangre se depositarían en residuos biológicos, las lancetas en contenedores de punzocortantes y los restos de colorante y líquidos de lavado en los recipientes destinados a residuos químicos, siguiendo las normas del laboratorio.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P07` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 1-12-26 |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja|
+| Modalidad y origen de evidencia | Tinción real supervisada |
+| Materiales, equipo o fuente usados |Portaobjetos, puente de tinción, cristalizador, pipetas Pasteur, frasco lavador, temporizador, microscopio óptico y colorante de Wright.|
+| Controles | |
+| Resultado |Preparación sanguínea teñida mediante la técnica de Wright.  |
+| Interpretación | Técnica diferencial que permite distinguir los elementos formes de la sangre mediante sus características de coloración y morfología. |
+| Incidencias y acciones |- |
+| Ruta de residuos |Residuos biológicos, punzocortantes y químicos separados según las normas del laboratorio.  |
+| Estado de entrega |Entregado |
