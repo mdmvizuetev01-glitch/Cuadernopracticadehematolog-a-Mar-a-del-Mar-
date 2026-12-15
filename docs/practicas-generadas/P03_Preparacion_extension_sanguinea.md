@@ -205,13 +205,14 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 Compara tus extensiones y justifica cuál presenta mejor calidad técnica y qué defectos observas. Relaciona la valoración con el origen de la sangre, la técnica y las evidencias. No formules diagnóstico ni afirmes validez clínica.
 
-[Escribe aquí tu interpretación técnica.]
+La extensión que presenta mejor calidad técnica es aquella que tiene una distribución homogénea, un grosor progresivo y un borde final en forma de pluma, sin acumulaciones ni estrías.
+Los defectos observados pueden deberse a una cantidad excesiva o insuficiente de sangre, una inclinación incorrecta del portaobjetos o una velocidad irregular al realizar la extensión.El origen de la sangre también influye: la muestra capilar debe extenderse rápidamente y la venosa debe estar bien mezclada con el anticoagulante.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-
+Se considera que el objetivo se ha alcanzado parcialmente, ya que se consiguió preparar la extensión sanguínea, aunque la calidad depende de la uniformidad y el grosor de la muestra. Los posibles defectos pueden estar relacionados con la cantidad de sangre utilizada y la velocidad o inclinación del portaobjetos durante la extensión.Como limitación, la calidad de la preparación puede verse afectada por el origen de la sangre y por la modalidad realmente realizada
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
