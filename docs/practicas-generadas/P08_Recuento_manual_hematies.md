@@ -130,8 +130,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-| No aplica |Punzocortantes |
-
+| Material contaminado con sangre |Biológico |
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -230,13 +229,18 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 Aplicar reglas de recuento, volumen, dilución y unidades a la muestra o modalidad asignada, y comprobar la coherencia de los registros. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+El recuento manual de hematíes mediante la cámara Improved Neubauer permite determinar la concentración de glóbulos rojos presentes en una muestra sanguínea. Para ello se utiliza una dilución conocida y se cuentan los hematíes presentes en cinco cuadrados medianos del cuadrado central de la cámara, cuatro situados en las esquinas y uno en el centro.
+La cámara tiene una profundidad nominal de 0,1 mm y las cinco áreas seleccionadas ocupan una superficie total de 0,2 mm², por lo que el volumen contado es de 0,02mm³.
+Para una dilución 1:200 se utiliza el factor 10 000, mientras que para una dilución 1:100 se utiliza el factor 5 000. La fórmula permite expresar el resultado en hematíes/µL y posteriormente convertirlo a hematíes/L.
+Es importante que la distribución de los hematíes sea uniforme y que no existan burbujas, rebosamientos o errores de carga, ya que pueden alterar el resultado. También debe mantenerse el mismo criterio de inclusión y exclusión de los bordes durante todo el recuento.
+En esta actividad no se dispone de los recuentos reales de cada cuadrado ni de los resultados de ambos lados de la cámara. Por tanto, no es posible obtener una concentración numérica ni comprobar la concordancia entre ambos lados. La interpretación queda limitada al fundamento técnico y a los cálculos que permite el procedimiento.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo y conecta tu conclusión con el recuento, los cálculos y el procedimiento realmente realizados. Explica qué evidencia la sostiene y cuáles fueron sus limitaciones.
 
-[Escribe aquí tu conclusión.]
+He aprendido que es fundamental mantener una distribución uniforme de las células, seguir un orden durante el recuento y aplicar correctamente las reglas de los bordes para evitar errores.
+El objetivo se ha alcanzado parcialmente, ya que he podido comprender el procedimiento y su fundamento matemático, pero no he podido obtener un resultado experimental en hematíes/µL ni hematíes/L al no disponer de los recuentos individuales. Esta es la principal limitación de la actividad.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -244,19 +248,19 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso previo a la lectura al microscopio (homogeneización de la dilución, colocación del cubreobjetos o carga por capilaridad) resultó más crítico en tu caso y cómo verificaste que se ejecutó correctamente?
 
-   [Respuesta del alumnado]
+Considero que la homogeneización de la dilución es uno de los pasos más importantes, porque permite que los hematíes se distribuyan uniformemente antes de cargar la cámara. Si no se mezcla correctamente, pueden acumularse más células en unas zonas que en otras y producir errores en el recuento. Para comprobarlo habría que seguir las indicaciones del procedimiento y observar que la distribución es homogénea.
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-   [Respuesta del alumnado]
+Si se confunde una dilución 1:100 con una 1:200 y se aplica un factor incorrecto, el resultado final sería erróneo. Por ejemplo, si se utiliza una dilución 1:200 pero se aplica el factor 5.000 en lugar de 10.000, el resultado sería la mitad del valor correcto. Si se aplica el factor 10.000 a una dilución 1:100, el resultado sería el doble del correcto. El error afectaría tanto a hematíes/µL como a hematíes/L.
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
-   [Respuesta del alumnado]
+El método presenta limitaciones como el pequeño volumen de muestra contado, la posible distribución irregular de los hematíes, los errores de observación y la fatiga visual. También puede haber diferencias entre los dos lados de la cámara. Estas limitaciones hacen necesario realizar el recuento cuidadosamente y comprobar la concordancia de los resultados. En esta actividad, además, no se dispone de mediciones experimentales propias.
 
 **4. Aprendizaje y transferencia:** Si tuvieras que formar a un compañero que realiza esta práctica por primera vez, ¿qué tres consejos prácticos le darías basándote en los errores o dificultades que has encontrado hoy?
 
-   [Respuesta del alumnado]
+Le recomendaría comprobar siempre la dilución antes de comenzar, asegurarse de que la cámara y el cubreobjetos están correctamente colocados y seguir un orden sistemático durante el recuento para evitar contar dos veces las mismas células. También es importante revisar las unidades y los cálculos antes de registrar el resultado final.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -267,12 +271,12 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
 | Agrupamiento |Individual |
 | Modalidad y origen de evidencia ||
-| Materiales, equipo o fuente usados ||
-| Controles | - |
+| Materiales, equipo o fuente usados |Cámara Improved Neubauer como fundamento teórico, documentación de la práctica y calculadora.|
+| Controles |  Revisión de la fórmula, dilución, volumen contado y unidades.|
 | Resultado | 	 |
-| Interpretación |  |
+| Interpretación |  Se ha comprendido el fundamento del recuento manual y la importancia de la dilución y el volumen contado.|
 | Incidencias y acciones | No aplica |
-| Ruta de residuos | No aplica |
+| Ruta de residuos |No aplica |
 | Estado de entrega | Entregado |
 
 
