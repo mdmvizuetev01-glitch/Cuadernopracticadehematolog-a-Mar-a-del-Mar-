@@ -238,7 +238,7 @@ Mejoraría el control del tamaño de la gota y practicaría el movimiento del ex
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 15/10/26 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
 | Agrupamiento |  Grupo 4 |
 | Modalidad y origen de evidencia | Real autorizada — sangre capilar propia |
@@ -248,4 +248,4 @@ Mejoraría el control del tamaño de la gota y practicaría el movimiento del ex
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
 | Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega |entregado|
